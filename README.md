@@ -75,7 +75,7 @@ These stills are from one real test of the skill: three.js, no GPU, four rounds 
 | [`scripts/motion.py`](skills/motion-studio/scripts/motion.py) | finds sudden jumps and sliding feet in numbers |
 | [`examples/`](examples) | 3 prompts ready to paste |
 
-The other 15 prompts are on [the page](https://www.senyo-labs.xyz/motion-studio). Free, you unlock them with a post on X.
+The other 15 prompts are on [the page](https://www.senyo-labs.xyz/motion-studio). Free, no sign-up, the page opens at once.
 
 <h3><img src="assets/head-course.webp" width="100%" alt="Full course"></h3>
 
